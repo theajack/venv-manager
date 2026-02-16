@@ -12,8 +12,8 @@ pvem  # Python venv selector
 
 # Or use directly without install:
 
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/cvem.sh)
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/pvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/cvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/pvem.sh)
 ```
 
 | Command | Description |
@@ -27,10 +27,10 @@ Run directly via [jsDelivr](https://www.jsdelivr.com/) CDN — nothing to instal
 
 ```bash
 # Conda environment selector
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/cvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/cvem.sh)
 
 # Python venv selector
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/pvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/pvem.sh)
 ```
 
 ## Install via npm

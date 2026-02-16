@@ -12,8 +12,8 @@ pvem  # Python venv 选择器
 
 # 或免安装直接使用：
 
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/cvem.sh)
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/pvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/cvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/pvem.sh)
 ```
 
 | 命令 | 说明 |
@@ -27,10 +27,10 @@ source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/pvem.sh)
 
 ```bash
 # Conda 环境选择器
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/cvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/cvem.sh)
 
 # Python venv 选择器
-source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/pvem.sh)
+source <(curl -fsSL https://cdn.jsdelivr.net/gh/theajack/venv-manager/scripts/pvem.sh)
 ```
 
 ## 通过 npm 安装

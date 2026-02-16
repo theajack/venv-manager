@@ -1,6 +1,6 @@
 {
   "name": "venv-manager",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Interactive conda environment and Python venv selector",
   "bin": {
     "cvem": "./bin/cvem.js",
