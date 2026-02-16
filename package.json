@@ -1,0 +1,24 @@
+{
+  "name": "venv-manager",
+  "version": "1.1.0",
+  "description": "Interactive conda environment and Python venv selector",
+  "bin": {
+    "cvem": "./bin/cvem.js",
+    "pvem": "./bin/pvem.js",
+    "vem-setup": "./bin/setup.js"
+  },
+  "scripts": {
+    "postinstall": "node ./bin/setup.js"
+  },
+  "keywords": [
+    "conda",
+    "venv",
+    "python",
+    "environment",
+    "virtualenv"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  }
+}
